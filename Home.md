@@ -12,6 +12,7 @@ Welcome to the energy-tests wiki!
 * http://www.klimaretter.info/
 
 #Menschen 
-* Richard Heinberg (Peak Oil)
-* Rob Hopkins (Transition Towns)
+* Richard Heinberg (Peak Oil) [https://www.youtube.com/watch?v=po5PaVHmVdU]
+* Bill McKibben (350.org) [https://www.youtube.com/watch?v=KuCGVwJIRd0]
+* Rob Hopkins (Transition Towns) [https://www.youtube.com/watch?v=r3L9n20myqk]
 * Niko Paech (Suffizienz) [https://www.youtube.com/watch?v=lI0Xc2CWPjM]
