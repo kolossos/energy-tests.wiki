@@ -16,3 +16,8 @@ Welcome to the energy-tests wiki!
 * Bill McKibben (350.org) [https://www.youtube.com/watch?v=KuCGVwJIRd0]
 * Rob Hopkins (Transition Towns) [https://www.youtube.com/watch?v=r3L9n20myqk]
 * Niko Paech (Suffizienz) [https://www.youtube.com/watch?v=lI0Xc2CWPjM]
+
+#Videos
+##Leben mit der Energiewende -ausgewählte Folgen
+* https://youtu.be/qp4jv07urrk?t=20m34s Chr. v. Hirschhausen (dt.Stromnetz)
+* https://youtu.be/UZ8KlzKZGQY?t=24m23s Michael Kopatz - Wuppertal-Institut (Suffizienz) 
