@@ -1,5 +1,5 @@
 Livedaten der Windkraftanlage Neos1:
-*http://87.190.238.153/~ubuntu/PyOPC-visualizeSQLite3.nbconvert.html
+* http://87.190.238.153/~ubuntu/PyOPC-visualizeSQLite3.nbconvert.html
 
 # Weblinks
 ##Technik
