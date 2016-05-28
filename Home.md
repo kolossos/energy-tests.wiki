@@ -4,6 +4,7 @@ Livedaten der Windkraftanlage Neos1:
 # Weblinks
 ##Strom-Hacker
 * http://netzsin.us Netzfrequenzmessung
+
    (https://www.youtube.com/watch?v=AzEmvX8_1jc Wie man einen Blackout verursacht [32c3])
 
 * stromhaltig.de (Grünstromindex, Redispatch-Auswertungen, ...)
