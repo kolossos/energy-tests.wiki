@@ -2,6 +2,11 @@ Livedaten der Windkraftanlage Neos1:
 * http://87.190.238.153/~ubuntu/PyOPC-visualizeSQLite3.nbconvert.html
 
 # Weblinks
+##Strom-Hacker
+* http://netzsin.us
+** [https://www.youtube.com/watch?v=AzEmvX8_1jc Wie man einen Blackout verursacht [32c3]]
+* stromhaltig.de (Grünstromindex, Redispatch-Auswertungen, ...)
+
 ##Technik
 * http://www.lowtechmagazine.com (alte & energiesparende Technik)
 * http://energiespeicher.blogspot.de/ (Energiespeicher-Blog)
