@@ -16,6 +16,7 @@ Livedaten der Windkraftanlage Neos1:
 * https://energy-charts.de/power_de.htm (Diagramme von Energiearten)
 
 ##Klima
+* http://www.heise.de/tp/inhalt/schau/default.html Telepolis-Energie&Klima-Wochenschau
 * http://www.scilogs.de/klimalounge/
 * http://www.klimaretter.info/
 
