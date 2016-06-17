@@ -20,7 +20,7 @@ Livedaten der Windkraftanlage Neos1:
 * http://www.scilogs.de/klimalounge/
 * http://www.klimaretter.info/
 * http://nsidc.org/arcticseaicenews/charctic-interactive-sea-ice-graph/ Grafik der Eisbedeckung in der Arktis
-* https://www.umweltbundesamt.de/sites/default/files/medien/378/publikationen/klimaneutral_leben_4.pdf vers. Wege für ein klimaneutrales Leben
+* https://www.umweltbundesamt.de/publikationen/klimaneutral-leben vers. Wege für ein klimaneutrales Leben
 
 #Menschen 
 * Richard Heinberg (Peak Oil) [https://www.youtube.com/watch?v=po5PaVHmVdU]
