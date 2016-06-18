@@ -19,6 +19,8 @@ Livedaten der Windkraftanlage Neos1:
 * http://www.heise.de/tp/inhalt/schau/default.html Telepolis-Energie&Klima-Wochenschau
 * http://www.scilogs.de/klimalounge/
 * http://www.klimaretter.info/
+
+* https://earth.nullschool.net/#current/wind/surface/level/orthographic=-351.29,40.59,875 Wetterdaten auf verschiedenen Höhen (Windgeschindigkeiten, Meeresströmungen, ...)
 * http://nsidc.org/arcticseaicenews/charctic-interactive-sea-ice-graph/ Grafik der Eisbedeckung in der Arktis
 * https://www.umweltbundesamt.de/publikationen/klimaneutral-leben vers. Wege für ein klimaneutrales Leben
 
