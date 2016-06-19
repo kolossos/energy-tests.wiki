@@ -1,5 +1,7 @@
 Livedaten der Windkraftanlage Neos1:
 * http://87.190.238.153/~ubuntu/PyOPC-visualizeSQLite3.nbconvert.html
+Datenbank der Anlage (sqLite):
+* http://87.190.238.153/~ubuntu/egneos2.db
 
 # Weblinks
 ##Strom-Hacker
