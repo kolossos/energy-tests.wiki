@@ -10,7 +10,7 @@ Datenbank der Anlage (sqLite):
 
    (https://www.youtube.com/watch?v=AzEmvX8_1jc Wie man einen Blackout verursacht [32c3])
 
-* stromhaltig.de (Grünstromindex, Redispatch-Auswertungen, ...)
+* http://stromhaltig.de (Grünstromindex, Redispatch-Auswertungen, ...)
 
 ##Technik
 * http://www.lowtechmagazine.com (alte & energiesparende Technik)
