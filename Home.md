@@ -21,6 +21,7 @@ Datenbank der Anlage (sqLite):
 ##Klima
 * http://www.heise.de/tp/inhalt/schau/default.html Telepolis-Energie&Klima-Wochenschau
 * http://www.scilogs.de/klimalounge/
+* https://www.youtube.com/channel/UCPaPEGS04KYV_RbkCLZXbMw Earth 101
 * http://www.klimaretter.info/
 
 * https://earth.nullschool.net/#current/wind/surface/level/orthographic=-351.29,40.59,875 Wetterdaten auf verschiedenen Höhen (Windgeschindigkeiten, Meeresströmungen, ...)
