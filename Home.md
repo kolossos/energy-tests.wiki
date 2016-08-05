@@ -17,7 +17,7 @@ Datenbank der Anlage (sqLite):
 * http://energiespeicher.blogspot.de/ (Energiespeicher-Blog)
 * http://blog.stromhaltig.de/ (dt. Stromnetz)
 * https://energy-charts.de/power_de.htm (Diagramme von Energiearten)
-
+* http://scigrid.de/ Stromnetz auf der Basis von OpenStreetMap
 ##Klima
 * http://www.heise.de/tp/inhalt/schau/default.html Telepolis-Energie&Klima-Wochenschau
 * http://www.scilogs.de/klimalounge/
