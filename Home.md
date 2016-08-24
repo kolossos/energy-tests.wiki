@@ -18,11 +18,15 @@ Datenbank der Anlage (sqLite):
 * http://blog.stromhaltig.de/ (dt. Stromnetz)
 * https://energy-charts.de/power_de.htm (Diagramme von Energiearten)
 * http://scigrid.de/ Stromnetz auf der Basis von OpenStreetMap
+* http://pvwatts.nrel.gov/pvwatts.php PV-Berechnung auch für Deutschland (von NREL)
+
 ##Klima
 * http://www.heise.de/tp/inhalt/schau/default.html Telepolis-Energie&Klima-Wochenschau
 * http://www.scilogs.de/klimalounge/
 * https://www.youtube.com/channel/UCPaPEGS04KYV_RbkCLZXbMw Earth 101
 * http://www.klimaretter.info/
+* https://werdis.dwd.de/werdis/toSimpleSearch2.do Klimadaten des DWD
+  ftp://ftp-cdc.dwd.de/pub/CDC/observations_germany/climate/hourly/wind/historical/
 
 * https://earth.nullschool.net/#current/wind/surface/level/orthographic=-351.29,40.59,875 Wetterdaten auf verschiedenen Höhen (Windgeschindigkeiten, Meeresströmungen, ...)
 * http://nsidc.org/arcticseaicenews/charctic-interactive-sea-ice-graph/ Grafik der Eisbedeckung in der Arktis
