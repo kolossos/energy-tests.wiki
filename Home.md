@@ -1,4 +1,4 @@
-Livedaten der Windkraftanlage Neos1:
+Livedaten der Windkraftanlage NeosWind1:
 * http://87.190.238.153/~ubuntu/PyOPC-visualizeSQLite3.nbconvert.html
 
 Datenbank der Anlage (sqLite):
@@ -18,6 +18,7 @@ Datenbank der Anlage (sqLite):
 * http://energiespeicher.blogspot.de/ (Energiespeicher-Blog)
 * http://blog.stromhaltig.de/ (dt. Stromnetz)
 * https://energy-charts.de/power_de.htm (Diagramme von Energiearten)
+* http://www.electricitymap.org/ (Europakarte des Stromaustausches und der Erzeugungsarten)
 * http://scigrid.de/ Stromnetz auf der Basis von OpenStreetMap
 * http://pvwatts.nrel.gov/pvwatts.php PV-Berechnung auch für Deutschland (von NREL)
 
