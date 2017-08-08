@@ -35,13 +35,14 @@ Datenbank der Anlage (sqLite):
 
 * https://earth.nullschool.net/#current/wind/surface/level/orthographic=-351.29,40.59,875 Wetterdaten auf verschiedenen Höhen (Windgeschindigkeiten, Meeresströmungen, ...)
 * http://nsidc.org/arcticseaicenews/charctic-interactive-sea-ice-graph/ Grafik der Eisbedeckung in der Arktis
+* https://www7320.nrlssc.navy.mil/hycomARC/arctic.html Eisdicke in der Arktis
 * https://www.umweltbundesamt.de/publikationen/klimaneutral-leben vers. Wege für ein klimaneutrales Leben
 
 #Menschen 
-* Richard Heinberg (Peak Oil) [https://www.youtube.com/watch?v=po5PaVHmVdU]
-* Bill McKibben (350.org) [https://www.youtube.com/watch?v=KuCGVwJIRd0]
-* Rob Hopkins (Transition Towns) [https://www.youtube.com/watch?v=r3L9n20myqk]
-* Niko Paech (Suffizienz) [https://www.youtube.com/watch?v=lI0Xc2CWPjM]
+* Richard Heinberg (Peak Oil) https://www.youtube.com/watch?v=po5PaVHmVdU
+* Bill McKibben (350.org) https://www.youtube.com/watch?v=KuCGVwJIRd0
+* Rob Hopkins (Transition Towns) https://www.youtube.com/watch?v=r3L9n20myqk
+* Niko Paech (Suffizienz) https://www.youtube.com/watch?v=lI0Xc2CWPjM
 
 #Videos
 ##Leben mit der Energiewende -ausgewählte Folgen
