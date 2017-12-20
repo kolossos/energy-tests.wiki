@@ -26,6 +26,7 @@ Talk zum Thema:
 * http://pvwatts.nrel.gov/pvwatts.php PV-Berechnung auch für Deutschland (von NREL)
 * http://www.wind-turbine-models.com/turbines/935-enercon-e-101-e2-3.050 Leistungsdiagramme von WEA's
 * https://libresolar.github.io/ Opensource Solarwechselrichter
+* http://www.50hertz.com/Netzlast/Karte/index.html
 
 ##Klima
 * http://www.heise.de/tp/inhalt/schau/default.html Telepolis-Energie&Klima-Wochenschau
