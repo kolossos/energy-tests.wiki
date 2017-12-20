@@ -8,7 +8,7 @@ Talk zum Thema:
 * https://egneos.de/vortrag-auf-konferenz-datenspuren-zum-windrad/
 
 # Weblinks
-##Strom-Hacker
+## Strom-Hacker
 * http://netzsin.us Netzfrequenzmessung
 
    (https://www.youtube.com/watch?v=AzEmvX8_1jc Wie man einen Blackout verursacht [32c3])
@@ -16,7 +16,7 @@ Talk zum Thema:
 * http://stromhaltig.de (Grünstromindex, Redispatch-Auswertungen, ...)
 * http://openenergymonitor.org (Opensource-Energiemessgeräte, Verbrauchssteuerung und Datenvisualisierung) 
 
-##Technik
+## Technik
 * http://www.lowtechmagazine.com (alte & energiesparende Technik)
 * http://energiespeicher.blogspot.de/ (Energiespeicher-Blog)
 * http://blog.stromhaltig.de/ (dt. Stromnetz)
@@ -28,7 +28,7 @@ Talk zum Thema:
 * https://libresolar.github.io/ Opensource Solarwechselrichter
 * http://www.50hertz.com/Netzlast/Karte/index.html
 
-##Klima
+## Klima
 * http://www.heise.de/tp/inhalt/schau/default.html Telepolis-Energie&Klima-Wochenschau
 * http://www.scilogs.de/klimalounge/
 * https://www.youtube.com/channel/UCPaPEGS04KYV_RbkCLZXbMw Earth 101
@@ -42,13 +42,13 @@ Talk zum Thema:
 * https://www7320.nrlssc.navy.mil/hycomARC/arctic.html Eisdicke in der Arktis
 * https://www.umweltbundesamt.de/publikationen/klimaneutral-leben vers. Wege für ein klimaneutrales Leben
 
-#Menschen 
+# Menschen 
 * Richard Heinberg (Peak Oil) https://www.youtube.com/watch?v=po5PaVHmVdU
 * Bill McKibben (350.org) https://www.youtube.com/watch?v=KuCGVwJIRd0
 * Rob Hopkins (Transition Towns) https://www.youtube.com/watch?v=r3L9n20myqk
 * Niko Paech (Suffizienz) https://www.youtube.com/watch?v=lI0Xc2CWPjM
 
-#Videos
-##Leben mit der Energiewende -ausgewählte Folgen
+# Videos
+## Leben mit der Energiewende -ausgewählte Folgen
 * https://youtu.be/qp4jv07urrk?t=20m34s Chr. v. Hirschhausen (dt.Stromnetz)
 * https://youtu.be/UZ8KlzKZGQY?t=24m23s Michael Kopatz - Wuppertal-Institut (Suffizienz) 
