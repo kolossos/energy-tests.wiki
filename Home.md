@@ -4,6 +4,9 @@ Livedaten der Windkraftanlage NeosWind1:
 Datenbank der Anlage (sqLite):
 * https://data.egneos.de/~ubuntu/egneos2.db
 
+Talk zum Thema:
+* https://egneos.de/vortrag-auf-konferenz-datenspuren-zum-windrad/
+
 # Weblinks
 ##Strom-Hacker
 * http://netzsin.us Netzfrequenzmessung
