@@ -36,11 +36,11 @@ Talk zum Thema:
 * https://werdis.dwd.de/werdis/toSimpleSearch2.do Klimadaten des DWD
 * ftp://ftp-cdc.dwd.de/pub/CDC/observations_germany/climate/hourly/wind/historical/ FTP-Server des DWD
 
-
 * https://earth.nullschool.net/#current/wind/surface/level/orthographic=-351.29,40.59,875 Wetterdaten auf verschiedenen Höhen (Windgeschindigkeiten, Meeresströmungen, ...)
 * http://nsidc.org/arcticseaicenews/charctic-interactive-sea-ice-graph/ Grafik der Eisbedeckung in der Arktis
 * https://www7320.nrlssc.navy.mil/hycomARC/arctic.html Eisdicke in der Arktis
 * https://www.umweltbundesamt.de/publikationen/klimaneutral-leben vers. Wege für ein klimaneutrales Leben
+* https://www.youtube.com/watch?v=MFFt-D36MiE Film "Age of Stupid" -Pädagogik mit dem Holzhammer, aber scheinbar notwendig bei der Farge, warum wir nicht genug tuen.  
 
 # Menschen 
 * Richard Heinberg (Peak Oil) https://www.youtube.com/watch?v=po5PaVHmVdU
