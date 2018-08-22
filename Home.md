@@ -30,12 +30,13 @@ Talk zum Thema:
 
 ## Klima
 * http://www.heise.de/tp/inhalt/schau/default.html Telepolis-Energie&Klima-Wochenschau
-* http://www.scilogs.de/klimalounge/
+* http://www.scilogs.de/klimalounge/ Robert Scribbler
 * https://www.youtube.com/channel/UCPaPEGS04KYV_RbkCLZXbMw Earth 101
-* http://www.klimaretter.info/
+* http://www.klimareporter.de
+* https://www.youtube.com/user/LuthielV/videos
 * https://werdis.dwd.de/werdis/toSimpleSearch2.do Klimadaten des DWD
 * ftp://ftp-cdc.dwd.de/pub/CDC/observations_germany/climate/hourly/wind/historical/ FTP-Server des DWD
-
+* http://earthpy.org/ Python Klimaanalysen
 * https://earth.nullschool.net/#current/wind/surface/level/orthographic=-351.29,40.59,875 Wetterdaten auf verschiedenen Höhen (Windgeschindigkeiten, Meeresströmungen, ...)
 * http://nsidc.org/arcticseaicenews/charctic-interactive-sea-ice-graph/ Grafik der Eisbedeckung in der Arktis
 * https://www7320.nrlssc.navy.mil/hycomARC/arctic.html Eisdicke in der Arktis
