@@ -27,6 +27,7 @@ Talk zum Thema:
 * http://www.wind-turbine-models.com/turbines/935-enercon-e-101-e2-3.050 Leistungsdiagramme von WEA's
 * https://libresolar.github.io/ Opensource Solarwechselrichter
 * http://www.50hertz.com/Netzlast/Karte/index.html
+* https://oemof.org/libraries/ Open Energy modeling framework
 
 ## Klima
 * http://www.heise.de/tp/inhalt/schau/default.html Telepolis-Energie&Klima-Wochenschau
