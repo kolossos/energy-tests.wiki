@@ -30,7 +30,8 @@ Talk zum Thema:
 
 ## Klima
 * http://www.heise.de/tp/inhalt/schau/default.html Telepolis-Energie&Klima-Wochenschau
-* http://www.scilogs.de/klimalounge/ Robert Scribbler
+* http://www.scilogs.de/klimalounge/ Stefan Rahmstorf
+* https://robertscribbler.com/   Robert Scribbler
 * https://www.youtube.com/channel/UCPaPEGS04KYV_RbkCLZXbMw Earth 101
 * http://www.klimareporter.de
 * https://www.youtube.com/user/LuthielV/videos
@@ -48,6 +49,7 @@ Talk zum Thema:
 * Bill McKibben (350.org) https://www.youtube.com/watch?v=KuCGVwJIRd0
 * Rob Hopkins (Transition Towns) https://www.youtube.com/watch?v=r3L9n20myqk
 * Niko Paech (Suffizienz) https://www.youtube.com/watch?v=lI0Xc2CWPjM
+* Greta Thunberg https://www.youtube.com/watch?v=EAmmUIEsN9A
 
 # Videos
 ## Leben mit der Energiewende -ausgewählte Folgen
