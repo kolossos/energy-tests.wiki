@@ -43,6 +43,7 @@ Talk zum Thema:
 * https://www7320.nrlssc.navy.mil/hycomARC/arctic.html Eisdicke in der Arktis
 * https://www.umweltbundesamt.de/publikationen/klimaneutral-leben vers. Wege für ein klimaneutrales Leben
 * https://www.youtube.com/watch?v=MFFt-D36MiE Film "Age of Stupid" -Pädagogik mit dem Holzhammer, aber scheinbar notwendig bei der Farge, warum wir nicht genug tuen.  
+* https://www.youtube.com/watch?v=Le0n4mCRkzY Svante Arrhenius and the Greenhouse Effect
 
 # Menschen 
 * Richard Heinberg (Peak Oil) https://www.youtube.com/watch?v=po5PaVHmVdU
