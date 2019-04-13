@@ -50,7 +50,7 @@ Talk zum Thema:
 
 # Menschen 
 * Richard Heinberg (Peak Oil) https://www.youtube.com/watch?v=po5PaVHmVdU
-* Bill McKibben (350.org) https://www.youtube.com/watch?v=KuCGVwJIRd0
+* Bill McKibben (350.org) https://www.youtube.com/watch?v=IsIfokifwSo
 * Rob Hopkins (Transition Towns) https://www.youtube.com/watch?v=r3L9n20myqk
 * Niko Paech (Suffizienz) https://www.youtube.com/watch?v=lI0Xc2CWPjM
 * Greta Thunberg https://www.youtube.com/watch?v=EAmmUIEsN9A
