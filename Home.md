@@ -47,6 +47,7 @@ Talk zum Thema:
 * https://www.youtube.com/watch?v=Le0n4mCRkzY Svante Arrhenius and the Greenhouse Effect
 * https://www.youtube.com/channel/UCRBwLPbXGsI2cJe9W1zfSjQ/videos "Just Have a Think"-Videos
 * https://www.youtube.com/watch?v=OAoPkVfeTo0 "Scientists for Future" Bundespressekonferenz
+* https://www.youtube.com/watch?v=0VOWi8oVXmo Climate of Concern - Royal Dutch Shell (1991)
 * https://www.youtube.com/watch?v=yXYYWVAAKRc "Die Erdzerstörer: Sind wir Menschen die Bösen?"
 
 # Menschen 
