@@ -43,6 +43,8 @@ Talk zum Thema:
 * http://nsidc.org/arcticseaicenews/charctic-interactive-sea-ice-graph/ Grafik der Eisbedeckung in der Arktis
 * https://www7320.nrlssc.navy.mil/GLBhycomcice1-12/arctic.html Eisdicke in der Arktis
 ** https://www7320.nrlssc.navy.mil/hycomARC/arctic.html Eisdicke in der Arktis (historisch)
+* https://worldview.earthdata.nasa.gov/ Satelitenaufnahmen (Waldbrände & Eisbewegungen) 
+
 * https://www.umweltbundesamt.de/publikationen/klimaneutral-leben vers. Wege für ein klimaneutrales Leben
 * https://www.youtube.com/watch?v=MFFt-D36MiE Film "Age of Stupid" -Pädagogik mit dem Holzhammer, aber scheinbar notwendig bei der Farge, warum wir nicht genug tuen.  
 * https://www.youtube.com/watch?v=Le0n4mCRkzY Svante Arrhenius and the Greenhouse Effect
