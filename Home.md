@@ -45,6 +45,7 @@ Talk zum Thema:
 ** https://www7320.nrlssc.navy.mil/hycomARC/arctic.html Eisdicke in der Arktis (historisch)
 * https://worldview.earthdata.nasa.gov/ Satelitenaufnahmen (Waldbrände & Eisbewegungen) 
 * https://earthengine.google.com/timelapse#v=50.9446,6.45977,9.794,latLng&t=2.64&ps=50&bt=19840101&et=20181231&startDwell=0&endDwell=0 Timelapse des Braunkohleabbaus
+* https://nasagrace.unl.edu/ Dürre in Europa
 
 * https://www.umweltbundesamt.de/publikationen/klimaneutral-leben vers. Wege für ein klimaneutrales Leben
 * https://klimawandel-schule.de/materialien/Handbuch/Handbuch_Klimawandel.pdf
