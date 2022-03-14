@@ -31,7 +31,7 @@ Talk zum Thema:
 
 ## Klima
 
-* https://globalwindatlas.info/
+* https://globalwindatlas.info/ weltweite Windpotentiale
 * http://www.heise.de/tp/inhalt/schau/default.html Telepolis-Energie&Klima-Wochenschau
 * http://www.scilogs.de/klimalounge/ Stefan Rahmstorf
 * https://robertscribbler.com/   Robert Scribbler
