@@ -30,6 +30,8 @@ Talk zum Thema:
 * https://oemof.org/libraries/ Open Energy modeling framework
 
 ## Klima
+
+* https://globalwindatlas.info/
 * http://www.heise.de/tp/inhalt/schau/default.html Telepolis-Energie&Klima-Wochenschau
 * http://www.scilogs.de/klimalounge/ Stefan Rahmstorf
 * https://robertscribbler.com/   Robert Scribbler
