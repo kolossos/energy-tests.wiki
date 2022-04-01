@@ -29,9 +29,10 @@ Talk zum Thema:
 * http://www.50hertz.com/Netzlast/Karte/index.html
 * https://oemof.org/libraries/ Open Energy modeling framework
 
-## Klima
-
+* https://re.jrc.ec.europa.eu/pvg_tools/de/ PVGIS PV-Berechnungen
 * https://globalwindatlas.info/ weltweite Windpotentiale
+
+## Klima
 * http://www.heise.de/tp/inhalt/schau/default.html Telepolis-Energie&Klima-Wochenschau
 * http://www.scilogs.de/klimalounge/ Stefan Rahmstorf
 * https://robertscribbler.com/   Robert Scribbler
