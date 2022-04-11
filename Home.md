@@ -15,6 +15,7 @@ Talk zum Thema:
 
 * http://stromhaltig.de (Grünstromindex, Redispatch-Auswertungen, ...)
 * http://openenergymonitor.org (Opensource-Energiemessgeräte, Verbrauchssteuerung und Datenvisualisierung) 
+* https://pandapower.org Stromnetz-simulation
 
 ## Technik
 * http://www.lowtechmagazine.com (alte & energiesparende Technik)
