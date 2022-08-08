@@ -1,3 +1,5 @@
+[[2022]]
+
 Livedaten der Windkraftanlage NeosWind1:
 * https://data.egneos.de/
 
