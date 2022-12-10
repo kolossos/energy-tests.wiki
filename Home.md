@@ -1,5 +1,3 @@
-[[2022]]
-
 Livedaten der Windkraftanlage NeosWind1:
 * https://data.egneos.de/
 
@@ -10,6 +8,9 @@ Talk zum Thema:
 * https://egneos.de/vortrag-auf-konferenz-datenspuren-zum-windrad/
 
 # Weblinks
+
+[[2022]]
+
 ## Strom-Hacker
 * http://netzsin.us Netzfrequenzmessung
 
