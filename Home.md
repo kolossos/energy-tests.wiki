@@ -34,6 +34,7 @@ Talk zum Thema:
 * https://oemof.org/libraries/ Open Energy modeling framework
 
 * https://re.jrc.ec.europa.eu/pvg_tools/de/ PVGIS PV-Berechnungen
+* https://solarkataster-sachsen.de/kartenanwendung/ Cooles Solarkataster Sachsen
 * https://globalwindatlas.info/ weltweite Windpotentiale
 
 ## Klima
